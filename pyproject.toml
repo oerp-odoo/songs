@@ -4,10 +4,10 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "songs"
-version = "0.1.0"
+version = "0.1.1"
 description = "Odoo Songs"
-readme = "README.rst"
-license = { text = "LGPLv3+" }
+readme = "README.md"
+license = "LGPL-3.0-or-later"
 authors = [
     { name = "Andrius Laukavičius", email = "dev@timefordev.com" },
 ]
@@ -15,7 +15,6 @@ requires-python = ">=3.10"
 classifiers = [
     "Intended Audience :: Developers",
     "Natural Language :: English",
-    "License :: OSI Approved :: GNU Lesser General Public License v3 or later (LGPLv3+)",
     "Programming Language :: Python",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.10",
