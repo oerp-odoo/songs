@@ -1,0 +1,16 @@
+*.pyc
+build/
+dist/
+develop-eggs/
+eggs/
+.eggs/
+.env
+.idea/
+.venv
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+*.~lock*
+*.swp
+*~
