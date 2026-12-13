@@ -4,13 +4,14 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "songs"
-version = "0.1.1"
+version = "0.1.2"
 description = "Odoo Songs"
 readme = "README.md"
 license = "LGPL-3.0-or-later"
 authors = [
     { name = "Andrius Laukavičius", email = "dev@timefordev.com" },
 ]
+dependencies = ["anthem==0.15.0"]
 requires-python = ">=3.10"
 classifiers = [
     "Intended Audience :: Developers",
